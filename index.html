@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Event Management System</h1>
+</header>
+
+<nav>
+    <button onclick="showSection('events')">Events</button>
+    <button onclick="showSection('participants')">Participants</button>
+    <button onclick="showSection('registration')">Registration</button>
+</nav>
+
+<section id="events" class="section">
+    <h2>Events</h2>
+    <table id="eventTable">
+        <tr>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Venue</th>
+        </tr>
+    </table>
+</section>
+
+<section id="participants" class="section hidden">
+    <h2>Participants</h2>
+    <table id="participantTable">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+    </table>
+</section>
+
+<section id="registration" class="section hidden">
+    <h2>Register Participant</h2>
+    <form id="regForm">
+        <label>Participant:</label>
+        <select id="participantSelect"></select>
+
+```
+    <label>Event:</label>
+    <select id="eventSelect"></select>
+
+    <button type="submit">Register</button>
+</form>
+
+<h3>Registrations</h3>
+<ul id="registrationList"></ul>
+```
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
